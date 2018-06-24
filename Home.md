@@ -44,9 +44,10 @@ Spectra1.FWM_S1(tMesh,tauMesh,Tdelay)
 
 This will create FWM time and frequency domain data as Spectra1.FWMS1 and Spectra1.FWMS1_E
 
-Note if you want to use the same diagrams to generate a double quantum spectrum call 
+Note: If you want to use the same diagrams to generate a double quantum spectrum call 
+
 Spectra1.FWM_S3(tMesh,tauMesh,Tdelay)
-This will create saved spectra in
-Spectra1.FWMS3 (time) and Spectra1.FWMS3_E (energy)
+
+This will create saved spectra in Spectra1.FWMS3 (time) and Spectra1.FWMS3_E (energy)
 
 
