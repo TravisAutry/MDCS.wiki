@@ -3,9 +3,11 @@ MDCS is a set of python tools for simulating/plotting/fitting spectra taken in m
 Requirements:
 
 Bare Package:
+
 numpy , pandas
 
 Fitting Classes:
+
 lmfit, emcee, corners
 
 
