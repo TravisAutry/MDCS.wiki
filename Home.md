@@ -19,7 +19,7 @@ D1.updateParams( [1,0,0,0,.4,.4,.4,.8,.001,.001]) #Use meV
 
 Once you update the Params they are printed as:
 *            meV       THz
-*  Dipole^4  1.000  1.000000 "Amplitude term proportional to dipole moments to the fourth"
+*            Dipole^4  1.000  1.000000 "Amplitude term proportional to dipole moments to the fourth"
 * W_tau     0.000  0.000000 "Energy during tau"
 * W_T       0.000  0.000000 "Energy during T"
 * W_t       0.000  0.000000 "Energy during t"
