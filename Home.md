@@ -1,13 +1,12 @@
 MDCS is a set of python tools for simulating/plotting/fitting spectra taken in multidimensional coherent spectroscopy.
 
 Requirements:
+
 Bare Package:
-Numpy
-Pandas
+numpy , pandas
+
 Fitting Classes:
-lmfit
-emcee
-corners
+lmfit, emcee, corners
 
 
 As of right now MDCS_Diagrams.py is the main file.  It includes two classes.  One for each Feynman diagram and one for generating multidimensional spectra.  The fitting code has not been uploaded.
