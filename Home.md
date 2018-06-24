@@ -19,16 +19,16 @@ D1.updateParams( [1,0,0,0,.4,.4,.4,.8,.001,.001]) #Use meV
 
 *Once you update the Params they are printed as:
 *            meV       THz
-*Dipole^4  1.000  1.000000 "Amplitude term proportional to dipole moments to the fourth"
-*W_tau     0.000  0.000000 "Energy during tau"
-*W_T       0.000  0.000000 "Energy during T"
-*W_t       0.000  0.000000 "Energy during t"
-g_tau     0.400  0.607707 "Linewidth during tau"
-g_T       0.400  0.607707 "Linewidth during T"
-g_t       0.400  0.607707 "Linewidth during t"
-Sigma     0.800  1.215414 "Inhomogeneous linewidth but not FWHM, just sigma of a gaussian"
-Delta     0.001  0.001519 "Chemical/Energy Shift, only applies during t" Can set to zero and use a different W_T
-Delta_g   0.001  0.001519 "Interaction induced dephasing, only applies during t" Can set to zero and use a 
+* Dipole^4  1.000  1.000000 "Amplitude term proportional to dipole moments to the fourth"
+* W_tau     0.000  0.000000 "Energy during tau"
+* W_T       0.000  0.000000 "Energy during T"
+* W_t       0.000  0.000000 "Energy during t"
+* g_tau     0.400  0.607707 "Linewidth during tau"
+* g_T       0.400  0.607707 "Linewidth during T"
+* g_t       0.400  0.607707 "Linewidth during t"
+* Sigma     0.800  1.215414 "Inhomogeneous linewidth but not FWHM, just sigma of a gaussian"
+* Delta     0.001  0.001519 "Chemical/Energy Shift, only applies during t" Can set to zero and use a different W_T
+* Delta_g   0.001  0.001519 "Interaction induced dephasing, only applies during t" Can set to zero and use a 
                            different g_T
 
 Let's do another one!
