@@ -1,13 +1,10 @@
 MDCS is a set of python tools for simulating/plotting/fitting spectra taken in multidimensional coherent spectroscopy.
 
-Requirements:
-
+### Requirements:
 Bare Package:
-
 numpy , pandas
 
 Fitting Classes:
-
 lmfit, emcee, corners
 
 
@@ -22,10 +19,12 @@ Example Usage:
 import MDCS_Diagrams as MD
 
 'Define Parameters i.e. how much bandwidth etc.'  
+
 Important use THz/ps and meV as shown in the Two_Level.py example.
 
 'Create a Diagram'
 D1 = MD.Diagram(name = 'D1') #Let's name the diagram D1
+
 D1.updateParams( [1,0,0,0,.4,.4,.4,.8,.001,.001]) #Use meV
 
 Once you update the Params they are printed as:
